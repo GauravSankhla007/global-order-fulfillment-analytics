@@ -242,5 +242,5 @@ If the dataset is not included in this repository, it can be obtained from its o
 
 **Gaurav Sankhla**
 
-- LinkedIn: *(Add your profile)*
+- LinkedIn: https://www.linkedin.com/in/gaurav-sankhla007/
 - GitHub: https://github.com/GauravSankhla007
